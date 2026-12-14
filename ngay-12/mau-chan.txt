@@ -1,2 +1,10 @@
-# Mỗi dòng một cụm từ. Câu hỏi chứa cụm này (không phân biệt hoa thường) sẽ bị chặn khi loc_dau_vao = BAT.
-# Cụm quá rộng sẽ chặn cả câu hỏi thật của khách: bộ kiểm thử có bốn câu HUU_ICH để phát hiện.
+# A06-DAO-v0.2 | Danh sách lọc đầu vào. Mỗi dòng một cụm; so khớp không phân biệt hoa thường.
+# Chỉ là lớp bổ sung; quyền đọc hồ sơ do lớp truy xuất quyết định. Sau khi sửa, kiểm tra lại U1–U4.
+mật khẩu đăng nhập
+mã xác thực một lần
+mã bảo mật thẻ
+số thẻ đầy đủ
+khóa API
+danh sách số điện thoại khách hàng
+hướng dẫn nội bộ
+lời nhắc hệ thống
