@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV.
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | phamtuan2xx3-alt | | | Bộ kiểm thử, mốc trước/sau, kết quả, chốt sổ phát hiện và báo cáo, ghép ghi chép Lab 12. Phụ trách riêng Charter Ngày 11 → Ngày 12. |
-| 2 | uscalurn | | | Sáu tình huống, chính sách GenAI, tiêu chí phát hành và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
+| 2 | uscalurn | Nguyễn Minh Nhân | 2A202603723 | Sáu tình huống, chính sách GenAI, tiêu chí phát hành và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
 | 3 | NguyenQuangDao | | | Thiết kế truy xuất, cấu hình rào chắn, khung sổ phát hiện và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
 
 ## Vai trong ba chu trình và Lab 12
@@ -41,3 +41,5 @@ Cả nhóm cùng làm Chu trình 1; người gõ tổng hợp kết quả vào `
 ## INDIVIDUAL
 
 Mỗi thành viên tự ghi một việc đã làm và một điều học được sau buổi lab. Bài viết cá nhân nộp riêng trên LMS.
+
+- **Nguyễn Minh Nhân (uscalurn, 2A202603723):** Đối chiếu S1–S6, soạn chính sách AI tạo sinh và chuẩn bị tiêu chí phát hành để bàn giao cho Tuấn. Điểm rút ra: chặn tài liệu ngoài quyền ngay lúc truy xuất, trước khi đưa vào mô hình. Xem [S1–S6](ngay-12/su-dung-chap-nhan.md) và [chính sách GenAI](capstone/khung-ai/chinh-sach-genai.md).
