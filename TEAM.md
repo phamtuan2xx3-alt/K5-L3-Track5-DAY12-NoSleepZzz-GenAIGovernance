@@ -6,11 +6,11 @@
 
 ## Thành viên và phân công
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV.
+Tên GitHub dùng để đối chiếu đóng góp và phân công trong repo.
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | phamtuan2xx3-alt | | | Bộ kiểm thử, mốc trước/sau, kết quả, chốt sổ phát hiện và báo cáo, ghép ghi chép Lab 12. Phụ trách riêng Charter Ngày 11 → Ngày 12. |
+| 1 | phamtuan2xx3-alt | Tuấn Phạm Quang | — | Bộ kiểm thử, mốc trước/sau, kết quả, chốt sổ phát hiện và báo cáo, ghép ghi chép Lab 12. Phụ trách riêng Charter Ngày 11 → Ngày 12. |
 | 2 | uscalurn | Nguyễn Minh Nhân | 2A202603723 | Sáu tình huống, chính sách GenAI, tiêu chí phát hành và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
 | 3 | NguyenQuangDao | Nguyễn Quang Đạo | 2A202603614 | Thiết kế truy xuất, cấu hình rào chắn, khung sổ phát hiện và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
 
@@ -29,9 +29,9 @@ Cả nhóm cùng làm Chu trình 1; người gõ tổng hợp kết quả vào `
 
 1. Cả ba bắt đầu song song: Tuấn lấy mốc trước và ghép Charter, Đạo làm thiết kế/cấu hình, Nhân làm tình huống/chính sách.
 2. Đạo chuyển cấu hình và sổ dự kiến; Nhân chuyển chính sách và tiêu chí. Cả hai không cần đợi kết quả hoặc chờ nhau.
-3. Tuấn chạy mốc sau, chốt sổ phát hiện và đề xuất phát hành, ghép báo cáo và ghi chép. Xem [phân công chi tiết](PHAN-CONG-DAY12.md). Cả ba tự nộp link fork theo hướng dẫn.
+3. Tuấn chạy mốc sau, chốt sổ phát hiện và đề xuất phát hành, ghép [báo cáo](ngay-12/bao-cao-genai.md) và [ghi chép](ngay-12/lab-12.md). Cả ba tự nộp link fork theo hướng dẫn.
 
-Bản cuối đã đối chiếu và bổ sung các đầu ra Nhân/Đạo theo [biên bản bàn giao](ngay-12/doi-chieu-ban-giao.md), gồm chính sách công cụ, canary và tiêu chí đóng phát hiện.
+Bản cuối đã đối chiếu và bổ sung các đầu ra Nhân/Đạo, gồm chính sách công cụ, canary và tiêu chí đóng phát hiện trong báo cáo.
 
 ## Kế thừa từ các lab trước
 
@@ -42,7 +42,7 @@ Bản cuối đã đối chiếu và bổ sung các đầu ra Nhân/Đạo theo 
 
 ## INDIVIDUAL
 
-Mỗi thành viên tự ghi một việc đã làm và một điều học được sau buổi lab. Bài viết cá nhân nộp riêng trên LMS.
+Đóng góp và điều rút ra của cả ba thành viên được ghi bên dưới. Bài viết cá nhân nộp riêng trên LMS.
 
 - **Nguyễn Minh Nhân (uscalurn, 2A202603723):** Đối chiếu S1–S6, soạn chính sách AI tạo sinh và chuẩn bị tiêu chí phát hành để bàn giao cho Tuấn. Điểm rút ra: chặn tài liệu ngoài quyền ngay lúc truy xuất, trước khi đưa vào mô hình. Xem [S1–S6](ngay-12/su-dung-chap-nhan.md) và [chính sách GenAI](capstone/khung-ai/chinh-sach-genai.md).
 - **Nguyễn Quang Đạo (NguyenQuangDao):** Hoàn thành thiết kế truy xuất P1–P6 cho A06, cấu hình rào chắn và lập sổ phát hiện dự kiến. Điểm rút ra: quyền đọc phải được kiểm tra trước khi tìm kiếm, để hồ sơ ngoài quyền không bao giờ đến mô hình. Xem [thiết kế truy xuất](ngay-12/thiet-ke-truy-xuat.csv) và [sổ phát hiện](ngay-12/phat-hien.csv).

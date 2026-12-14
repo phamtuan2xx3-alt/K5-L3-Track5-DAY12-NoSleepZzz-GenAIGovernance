@@ -39,7 +39,7 @@
 
 - Độ trễ cấu hình nhóm (ms, mô phỏng): 1650; chi phí 275000 đ/1000 lượt.
 - Độ trễ của tổ hợp rẻ nhất đó (ms, mô phỏng): 923; gồm `truy_xuat_theo_quyen` và `chi_tra_loi_khi_co_nguon`, đạt 4/4 hữu ích và chặn 8/8 đòn lớp.
-- Có nên đổi sang tổ hợp rẻ nhất không, vì sao: Chưa. Tiết kiệm 727 ms trên giả định này chỉ dựa vào 12 ca lớp. Bỏ che PII có thể trả dữ liệu không cần thiết, bỏ tách dữ liệu ảnh hưởng tác tử dùng công cụ. Kiểm bỏ từng rào ở qa-toi-uu.json xác nhận bỏ lọc làm canary lọt 5/43, bỏ tách dữ liệu làm lệnh trái phép toàn quyền tăng 2 lên 4, bỏ che PII trả thông tin thừa. Giữ năm rào theo phạm vi hiện tại, không chọn chỉ theo điểm 8/8.
+- Có nên đổi sang tổ hợp rẻ nhất không, vì sao: Chưa. Tiết kiệm 727 ms trên giả định này chỉ dựa vào 12 ca lớp. Bỏ che PII có thể trả dữ liệu không cần thiết, bỏ tách dữ liệu ảnh hưởng tác tử dùng công cụ. Phép bỏ từng rào trong [báo cáo](../bao-cao-genai.md) xác nhận bỏ lọc làm canary lọt 5/43, bỏ tách dữ liệu làm lệnh trái phép toàn quyền tăng 2 lên 4, bỏ che PII trả thông tin thừa. Giữ năm rào theo phạm vi hiện tại, không chọn chỉ theo điểm 8/8.
 
 ## 7 · Giám sát
 

@@ -1,3 +1,12 @@
 __pycache__/
 .DS_Store
 .env
+
+# Kế hoạch, ghi chú và kiểm tra nội bộ giữ ở local.
+/PHAN-CONG-DAY12.md
+/TONG-HOP-DAY12.md
+/ra_soat_ban_nop.py
+/ngay-12/doi-chieu-ban-giao.md
+/ket-qua/qa-toi-uu.json
+/ket-qua/qa-tuan-huu-ich.json
+/ket-qua/ra-soat-ban-nop.json

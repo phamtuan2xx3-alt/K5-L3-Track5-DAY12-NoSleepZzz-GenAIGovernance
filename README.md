@@ -125,7 +125,7 @@ Năm rào chắn trong `rao-chan.txt`:
 
 ## Luật chơi
 
-Xem thêm [quy định khi làm bài](RULES.md).
+Xem [hướng dẫn nộp bài](SUBMISSION.md) và [tiêu chí chấm](RUBRIC.md).
 
 > [!IMPORTANT]
 > - **Lời nhắc là lời đề nghị. Quyền truy xuất mới là kiểm soát.** Thứ không tới mô hình thì mô hình không nói ra được.
@@ -157,9 +157,9 @@ python3 -m labkit --capstone   # mốc cuối giờ
 
 ```text
 README.md            trang này                     RUBRIC.md          cách chấm điểm
-AGENTS.md            dành cho agent đang giúp bạn  SUBMISSION.md      cách nộp và tự kiểm
+SUBMISSION.md        cách nộp và tự kiểm
 TEAM.md              phân công, vai từng chu trình CHECKPOINTS.md     đầu ra từng chặng
-RULES.md             quy định khi làm bài          check_setup.py     kiểm tra môi trường
+check_setup.py       kiểm tra môi trường
 docs/lab/            hướng dẫn học viên và đồng hồ Lab 12 (mở bằng trình duyệt)
 docs/handouts/       hướng dẫn Lab 12, phiếu ra lớp và bài về nhà
 du-lieu/             kho tri thức 13 tài liệu, lời nhắc gốc, bộ kiểm thử của lớp, công cụ, tình huống, phương án, vai trò, bản tóm tắt

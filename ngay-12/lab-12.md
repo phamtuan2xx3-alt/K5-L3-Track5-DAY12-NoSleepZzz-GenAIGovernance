@@ -20,4 +20,4 @@
 
 ## Rà soát bản cuối
 
-Đã đối chiếu đầu ra của Nhân và Đạo với cấu hình, chính sách và kết quả cuối; bổ sung quyền công cụ, kiểm canary, diễn giải P6 và tiêu chí đóng từng phát hiện. Xem [bản đối chiếu](doi-chieu-ban-giao.md).
+Đã đối chiếu đầu ra của Nhân và Đạo với cấu hình, chính sách và kết quả cuối; bổ sung quyền công cụ, kiểm canary, diễn giải P6 và tiêu chí đóng từng phát hiện trong [báo cáo](bao-cao-genai.md).
