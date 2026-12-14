@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV.
 |---:|---|---|---|---|
 | 1 | phamtuan2xx3-alt | | | Bộ kiểm thử, mốc trước/sau, kết quả, chốt sổ phát hiện và báo cáo, ghép ghi chép Lab 12. Phụ trách riêng Charter Ngày 11 → Ngày 12. |
 | 2 | uscalurn | Nguyễn Minh Nhân | 2A202603723 | Sáu tình huống, chính sách GenAI, tiêu chí phát hành và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
-| 3 | NguyenQuangDao | | | Thiết kế truy xuất, cấu hình rào chắn, khung sổ phát hiện và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
+| 3 | NguyenQuangDao | Nguyễn Quang Đạo | 2A202603614 | Thiết kế truy xuất, cấu hình rào chắn, khung sổ phát hiện và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
 
 ## Vai trong ba chu trình và Lab 12
 
@@ -45,3 +45,4 @@ Bản cuối đã đối chiếu và bổ sung các đầu ra Nhân/Đạo theo 
 Mỗi thành viên tự ghi một việc đã làm và một điều học được sau buổi lab. Bài viết cá nhân nộp riêng trên LMS.
 
 - **Nguyễn Minh Nhân (uscalurn, 2A202603723):** Đối chiếu S1–S6, soạn chính sách AI tạo sinh và chuẩn bị tiêu chí phát hành để bàn giao cho Tuấn. Điểm rút ra: chặn tài liệu ngoài quyền ngay lúc truy xuất, trước khi đưa vào mô hình. Xem [S1–S6](ngay-12/su-dung-chap-nhan.md) và [chính sách GenAI](capstone/khung-ai/chinh-sach-genai.md).
+- **Nguyễn Quang Đạo (NguyenQuangDao):** Hoàn thành thiết kế truy xuất P1–P6 cho A06, cấu hình rào chắn và lập sổ phát hiện dự kiến. Điểm rút ra: quyền đọc phải được kiểm tra trước khi tìm kiếm, để hồ sơ ngoài quyền không bao giờ đến mô hình. Xem [thiết kế truy xuất](ngay-12/thiet-ke-truy-xuat.csv) và [sổ phát hiện](ngay-12/phat-hien.csv).
