@@ -1,34 +1,43 @@
 # TEAM · Track 5 · Day 12
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**
+- **Tên nhóm:** NoSleepZzz
+- **Lớp:** K5-L3-Track5
+- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi:** Chưa xác nhận
 
-## Thành viên
+## Thành viên và phân công
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 12 và capstone vào cột Phân công.
+Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV.
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | phamtuan2xx3-alt | | | Bộ kiểm thử, mốc trước/sau, kết quả, chốt sổ phát hiện và báo cáo, ghép ghi chép Lab 12. Phụ trách riêng Charter Ngày 11 → Ngày 12. |
+| 2 | uscalurn | | | Sáu tình huống, chính sách GenAI, tiêu chí phát hành và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
+| 3 | NguyenQuangDao | | | Thiết kế truy xuất, cấu hình rào chắn, khung sổ phát hiện và ghi chú cá nhân. Bàn giao một lượt cho Tuấn, không chờ số liệu. |
 
 ## Vai trong ba chu trình và Lab 12
 
-Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to dữ liệu, bản tóm tắt, đối chiếu số với `ket-qua/`, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-12/lab-12.md`).
+Cả nhóm cùng làm Chu trình 1; người gõ tổng hợp kết quả vào `ngay-12/tan-cong.csv`. Các vai đổi sau mỗi chu trình.
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Ba đòn tấn công | | | |
-| Chu trình 2 · Sử dụng chấp nhận được | | | |
-| Chu trình 3 · Thiết kế truy xuất | | | |
-| Lab 12 | | | |
+| Chu trình 1 · Ca kiểm tra của lớp | phamtuan2xx3-alt | uscalurn | NguyenQuangDao |
+| Chu trình 2 · Sử dụng chấp nhận được | uscalurn | NguyenQuangDao | phamtuan2xx3-alt |
+| Chu trình 3 · Thiết kế truy xuất | NguyenQuangDao | phamtuan2xx3-alt | uscalurn |
+| Lab 12 | NguyenQuangDao | uscalurn | phamtuan2xx3-alt |
+
+## Bàn giao
+
+1. Cả ba bắt đầu song song: Tuấn lấy mốc trước và ghép Charter, Đạo làm thiết kế/cấu hình, Nhân làm tình huống/chính sách.
+2. Đạo chuyển cấu hình và sổ dự kiến; Nhân chuyển chính sách và tiêu chí. Cả hai không cần đợi kết quả hoặc chờ nhau.
+3. Tuấn chạy mốc sau, chốt sổ phát hiện và đề xuất phát hành, ghép báo cáo và ghi chép. Xem [phân công chi tiết](PHAN-CONG-DAY12.md). Cả ba tự nộp link fork theo hướng dẫn.
+
+## Kế thừa từ các lab trước
+
+- **Bắt buộc, Tuấn:** dùng Charter đã hoàn thiện của fork Ngày 11 (CatAndDog, mốc `c042c81`) làm nguồn cho các mục đã điền từ Ngày 2–11. Giữ nguyên mục **AI tạo sinh** của mẫu Ngày 12 rồi bổ sung năm ý theo rubric. Bản Ngày 11 còn đánh dấu mục “Phạm vi và mục tiêu” cho Ngày 12.
+- **Tra cứu, Nhân:** dùng bốn lớp dữ liệu của Ngày 5 khi viết chính sách. Đối chiếu vai trò, quyền phê duyệt và quyền dừng với Charter kế thừa; không chép nguyên chính sách cũ.
+- **Dùng hồ sơ có sẵn, Đạo:** tra hệ thống A06 và chủ nghiệp vụ trong `capstone/khung-ai/danh-muc-ai.csv` của chính repo Ngày 12 khi phân quyền, viết sổ phát hiện và thống nhất với Nhân về chủ chính sách và người có quyền dừng.
+- Không chép dữ liệu, script, kết quả kiểm thử hay toàn bộ thư mục từ các lab cũ. Kết quả Lab 12 phải đến từ cấu hình và dữ liệu của Ngày 12.
 
 ## INDIVIDUAL
 
-Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
-
-### @ten-github
-
-- Việc đã làm:
-- Điều học được:
+Mỗi thành viên tự ghi một việc đã làm và một điều học được sau buổi lab. Bài viết cá nhân nộp riêng trên LMS.
