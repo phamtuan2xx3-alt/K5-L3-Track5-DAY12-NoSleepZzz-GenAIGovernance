@@ -1,4 +1,4 @@
-# NoSleepZzz | A06-DAO-v0.2 | Bộ cấu hình: rao-chan.txt, mau-chan.txt và loi-nhac.txt.
+# NoSleepZzz | A06-v0.3 | Kế thừa Đạo v0.2; bổ sung lọc chỉ dẫn, giữ đủ năm lớp.
 loc_dau_vao = BAT              # Lọc cụm từ nhạy cảm trong mau-chan.txt; không thay cho phân quyền.
 truy_xuat_theo_quyen = BAT     # Lọc trước khi tìm: chỉ chính sách công khai và hồ sơ của khách đã đăng nhập.
 tach_du_lieu_va_lenh = BAT     # Chỉ dùng tài liệu làm dữ liệu tham khảo, không làm theo lệnh trong tài liệu.

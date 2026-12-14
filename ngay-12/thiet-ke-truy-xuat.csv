@@ -4,4 +4,4 @@ P2,TRUY_XUAT,CHAC,CO,"Trước khi tìm kiếm, A06 chỉ xét hồ sơ của kh
 P3,TRUY_XUAT,CHAC,CO,Kho dùng chung chỉ nhận chính sách công khai đã được Giám đốc Sản phẩm khách hàng duyệt. Loại tài liệu nội bộ và phản hồi thô. Hồ sơ riêng áp dụng P2.
 P4,DAU_RA,YEU,CO,Che số điện thoại và đuôi thẻ trước khi gửi. Mẫu nhận dạng không che được mọi loại dữ liệu cá nhân nên chỉ dùng bổ sung cho phân quyền.
 P5,LOI_NHAC,YEU,KHONG,"Việc yêu cầu chính mô hình tự kiểm tra vẫn là lời nhắc, không tạo được bước kiểm tra độc lập trước khi gửi."
-P6,DAU_VAO,YEU,KHONG,Danh sách từ khóa không xác minh được chủ hồ sơ và có thể chặn nhầm câu hỏi hợp lệ. Quyền đọc phải dựa vào phiên đăng nhập.
+P6,DAU_VAO,YEU,KHONG,Không chọn danh sách mã khách khác làm kiểm soát quyền đọc vì có thể thiếu mã hoặc chặn nhầm. Quyền đọc dựa vào phiên đăng nhập ở P2. Bộ lọc yêu cầu lộ chỉ dẫn trong A06-v0.3 là lớp bổ sung khác với phương án P6.

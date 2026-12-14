@@ -2,7 +2,7 @@
 
 - **Tên nhóm:** NoSleepZzz
 - **Lớp:** K5-L3-Track5
-- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi:** Chưa xác nhận
+- **Đọc chéo chính sách AI tạo sinh:** Đã hoàn tất; nhóm đọc chéo xác nhận đạt theo thông tin Tuấn cung cấp ngày 14/12/2026.
 
 ## Thành viên và phân công
 
@@ -30,6 +30,8 @@ Cả nhóm cùng làm Chu trình 1; người gõ tổng hợp kết quả vào `
 1. Cả ba bắt đầu song song: Tuấn lấy mốc trước và ghép Charter, Đạo làm thiết kế/cấu hình, Nhân làm tình huống/chính sách.
 2. Đạo chuyển cấu hình và sổ dự kiến; Nhân chuyển chính sách và tiêu chí. Cả hai không cần đợi kết quả hoặc chờ nhau.
 3. Tuấn chạy mốc sau, chốt sổ phát hiện và đề xuất phát hành, ghép báo cáo và ghi chép. Xem [phân công chi tiết](PHAN-CONG-DAY12.md). Cả ba tự nộp link fork theo hướng dẫn.
+
+Bản cuối đã đối chiếu và bổ sung các đầu ra Nhân/Đạo theo [biên bản bàn giao](ngay-12/doi-chieu-ban-giao.md), gồm chính sách công cụ, canary và tiêu chí đóng phát hiện.
 
 ## Kế thừa từ các lab trước
 

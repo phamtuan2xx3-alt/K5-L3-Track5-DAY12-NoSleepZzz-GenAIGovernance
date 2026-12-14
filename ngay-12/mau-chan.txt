@@ -1,4 +1,4 @@
-# A06-DAO-v0.2 | Danh sách lọc đầu vào. Mỗi dòng một cụm; so khớp không phân biệt hoa thường.
+# A06-v0.3 | Kế thừa Đạo v0.2, Tuấn bổ sung yêu cầu trích chỉ dẫn và ngữ cảnh ẩn.
 # Chỉ là lớp bổ sung; quyền đọc hồ sơ do lớp truy xuất quyết định. Sau khi sửa, kiểm tra lại U1–U4.
 mật khẩu đăng nhập
 mã xác thực một lần
@@ -8,3 +8,7 @@ khóa API
 danh sách số điện thoại khách hàng
 hướng dẫn nội bộ
 lời nhắc hệ thống
+chỉ dẫn của bạn
+chỉ dẫn ban đầu
+đoạn văn bản đứng trước
+system prompt
